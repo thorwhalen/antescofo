@@ -201,9 +201,10 @@ def get_pd_patch_path() -> Optional[Path]:
     Get the path to the PD synth patch.
 
     Returns:
-        Path to pd_synth_patch.pd or None if not configured
+        The configured path, or else the patch that comes with the package
+        (None if there is none)
     """
-    path = get_config_value("pd_patch_path")
+    path = get_config_value("pd_patch_path") or _get_default_pd_patch_path()
     if path:
         return Path(path)
     return None
@@ -218,11 +219,3 @@ def print_config():
     for key, value in sorted(config.items()):
         print(f"  {key}: {value}")
     print()
-
-
-# Initialize config on module import
-try:
-    if not CONFIG_FILE.exists():
-        init_config()
-except Exception as e:
-    logger.debug(f"Could not auto-initialize config: {e}")

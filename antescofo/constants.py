@@ -38,7 +38,7 @@ ACTION_TRACE_TYPES = [
 # Internal commands that can be sent to Antescofo
 CMD_ASCOGRAPHCOMM = "ascographcomm"
 CMD_INCOMINGOSC = "incomingosc"
-CMD_INCOMING_OSC_PORT = "IncmingOscPort"
+CMD_INCOMING_OSC_PORT = "incomingoscport"
 CMD_ASCOGRAPHCONF = "ascographconf"
 CMD_LOAD = "load"
 CMD_START = "start"
