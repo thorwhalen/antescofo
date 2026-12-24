@@ -294,6 +294,9 @@ class AntescofoClient:
                        or None to subscribe to all events
             handler: Callback function that takes an Event object
 
+        Raises:
+            ValueError: If the string is not the name of an event type
+
         Example:
             >>> def on_tempo_change(event):
             ...     print(f"Tempo changed to: {event.data}")
@@ -305,7 +308,12 @@ class AntescofoClient:
 
         # Convert string to EventType if needed
         if isinstance(event_type, str):
-            event_type = EventType.from_message(event_type)
+            names = [t.value for t in EventType]
+            if event_type not in names:
+                raise ValueError(
+                    f"Unknown event type: {event_type!r}. Expected one of {', '.join(names)}"
+                )
+            event_type = EventType(event_type)
 
         self._osc.subscribe(event_type, handler)
 

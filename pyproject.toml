@@ -30,8 +30,6 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -50,10 +48,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/antescofo"
+Homepage = "https://github.com/thorwhalen/antescofo"
 Documentation = "https://antescofo-doc.ircam.fr/"
-Repository = "https://github.com/yourusername/antescofo"
-"Bug Tracker" = "https://github.com/yourusername/antescofo/issues"
+Repository = "https://github.com/thorwhalen/antescofo"
+"Bug Tracker" = "https://github.com/thorwhalen/antescofo/issues"
 
 [tool.setuptools.packages.find]
 where = [
@@ -62,6 +60,9 @@ where = [
 include = [
     "antescofo*",
 ]
+
+[tool.setuptools.package-data]
+antescofo = ["*.pd"]
 
 [tool.ruff]
 line-length = 100

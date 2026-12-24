@@ -36,14 +36,14 @@ pip install antescofo
 #### From Source
 
 ```bash
-git clone https://github.com/yourusername/antescofo.git
+git clone https://github.com/thorwhalen/antescofo.git
 cd antescofo
 pip install -e .
 ```
 
 ### Python Dependencies
 
-- Python >= 3.8
+- Python >= 3.10
 - python-osc >= 1.8.0
 
 ### Verifying Your Setup

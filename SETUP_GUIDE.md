@@ -7,7 +7,7 @@
 **File: `antescofo/util.py`**
 - Manages user config at `~/.config/antescofo/config.json`
 - Provides functions: `init_config()`, `load_config()`, `get_config_value()`, etc.
-- Auto-initializes config with sensible defaults on first import
+- Creates the config with sensible defaults on first use (not on import)
 - Includes path resolution utilities
 
 **Default Configuration:**
@@ -16,7 +16,7 @@
   "antescofo_send_port": 5678,        // Python → Antescofo
   "python_receive_port": 9999,        // Antescofo → Python  
   "pd_listen_port": 10000,            // Python → PD Synth
-  "pd_patch_path": "/path/to/pd_synth_patch.pd",
+  "pd_patch_path": null,
   "antescofo_external_path": "/Applications/Pd-0.56-2.app/Contents/Resources/extra/",
   "default_score_dir": "~/Music/antescofo_scores",
   "enable_logging": true,

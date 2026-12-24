@@ -48,8 +48,18 @@ def play_with_midi(
     else:
         port = mido.open_output()
 
+    sounding: list[int] = []  # the MIDI notes to end when time has passed
+    time_passed = False
+
     def _send_note(event: Event) -> None:
-        """Parse and send MIDI note."""
+        """End the notes of the previous events, then parse and send MIDI note.
+
+        Events without a duration (a chord) sound until the next event that has one ends.
+        """
+        nonlocal time_passed
+        if time_passed:
+            _send_notes_off()
+        time_passed = event.duration > 0
         parts = event.data.split()
         if len(parts) >= 2:
             # Extract MIDI note number (e.g., "C4 60" → 60)
@@ -58,14 +68,13 @@ def play_with_midi(
 
             # Send note on
             port.send(Message("note_on", note=midi_note, velocity=velocity))
+            sounding.append(midi_note)
             print(f"🎹 MIDI Note: {midi_note} (velocity {velocity})")
 
-    def _send_note_off(event: Event) -> None:
-        """Send note off after duration."""
-        parts = event.data.split()
-        if len(parts) >= 2:
-            midi_note = int(parts[1])
-            port.send(Message("note_off", note=midi_note))
+    def _send_notes_off() -> None:
+        """Send note off for the notes that are sounding."""
+        while sounding:
+            port.send(Message("note_off", note=sounding.pop()))
 
     try:
         player = SimpleScorePlayer(
@@ -76,6 +85,7 @@ def play_with_midi(
         player.play()
     finally:
         # Send all notes off and close port
+        _send_notes_off()
         port.send(Message("control_change", control=123, value=0))  # All notes off
         port.close()
 
