@@ -1,249 +1,767 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="alternate" type="text/markdown" href="index.html.md">
+<link rel="describedby" href="llms.txt" type="text/markdown">
+<link rel="alternate" type="text/markdown" href="index.html.md">
+<link rel="describedby" href="llms.txt"><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="API reference" href="api.html">
+
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
+        <title>antescofo</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    
+    
 
 
-<!DOCTYPE html>
-<html class="writer-html5" lang="en" data-content_root="./">
-<head>
-  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Welcome to antescofo’s documentation! &mdash; antescofo 0.1.2 documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
-      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-      <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
-
+<style>
+  body {
+    --color-code-background: #f0f0f0;
+  --color-code-foreground: black;
+  --color-brand-primary: #5a5e00;
+  --color-brand-content: #5a5e00;
   
-      <script src="_static/jquery.js?v=5d32c60e"></script>
-      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=92734c54"></script>
-      <script src="_static/doctools.js?v=fd6eb6e6"></script>
-      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
-      <script src="_static/toggleprompt.js?v=d7ede5d2"></script>
-      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
-      <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/js/theme.js"></script>
-    <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="antescofo" href="module_docs/antescofo.html" /> 
-</head>
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #b8c056;
+  --color-brand-content: #b8c056;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #b8c056;
+  --color-brand-content: #b8c056;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
 
-<body class="wy-body-for-nav"> 
-  <div class="wy-grid-for-nav">
-    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
-      <div class="wy-side-scroll">
-        <div class="wy-side-nav-search" >
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
 
-          
-          
-          <a href="#" class="icon icon-home">
-            antescofo
-          </a>
-<div role="search">
-  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
-    <input type="hidden" name="check_keywords" value="yes" />
-    <input type="hidden" name="area" value="default" />
-  </form>
-</div>
-        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
-              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo.html">antescofo</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/client.html">antescofo.client</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/constants.html">antescofo.constants</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/events.html">antescofo.events</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/exceptions.html">antescofo.exceptions</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/osc.html">antescofo.osc</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/score.html">antescofo.score</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/simple_antescofo_score_generator.html">antescofo.simple_antescofo_score_generator</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/types.html">antescofo.types</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/util.html">antescofo.util</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip.html">antescofo.wip</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/audio.html">antescofo.wip.audio</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/builder.html">antescofo.wip.builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/events.html">antescofo.wip.events</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/player.html">antescofo.wip.player</a></li>
-</ul>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
-        </div>
-      </div>
-    </nav>
-
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
-          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="#">antescofo</a>
-      </nav>
-
-      <div class="wy-nav-content">
-        <div class="rst-content">
-          <div role="navigation" aria-label="Page navigation">
-  <ul class="wy-breadcrumbs">
-      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active">Welcome to antescofo’s documentation!</li>
-      <li class="wy-breadcrumbs-aside">
-            <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
-      </li>
-  </ul>
-  <hr/>
-</div>
-          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
-           <div itemprop="articleBody">
-             
-  <section id="welcome-to-antescofo-s-documentation">
-<h1>Welcome to antescofo’s documentation!<a class="headerlink" href="#welcome-to-antescofo-s-documentation" title="Link to this heading"></a></h1>
-<div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo.html">antescofo</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.ActionTraceEvent"><code class="docutils literal notranslate"><span class="pre">ActionTraceEvent</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.AntescofoClient"><code class="docutils literal notranslate"><span class="pre">AntescofoClient</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.AntescofoException"><code class="docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.ConnectionError"><code class="docutils literal notranslate"><span class="pre">ConnectionError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.EventDispatcher"><code class="docutils literal notranslate"><span class="pre">EventDispatcher</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.EventType"><code class="docutils literal notranslate"><span class="pre">EventType</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.InvalidMessageError"><code class="docutils literal notranslate"><span class="pre">InvalidMessageError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.Map"><code class="docutils literal notranslate"><span class="pre">Map</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.OSCCommunicator"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.OSCError"><code class="docutils literal notranslate"><span class="pre">OSCError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.ScoreBuilder"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.ScoreError"><code class="docutils literal notranslate"><span class="pre">ScoreError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.ScoreFile"><code class="docutils literal notranslate"><span class="pre">ScoreFile</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.Tab"><code class="docutils literal notranslate"><span class="pre">Tab</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.TimeoutError"><code class="docutils literal notranslate"><span class="pre">TimeoutError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.from_osc_value"><code class="docutils literal notranslate"><span class="pre">from_osc_value()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.get_config_value"><code class="docutils literal notranslate"><span class="pre">get_config_value()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.init_config"><code class="docutils literal notranslate"><span class="pre">init_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.load_config"><code class="docutils literal notranslate"><span class="pre">load_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.print_config"><code class="docutils literal notranslate"><span class="pre">print_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.resolve_score_path"><code class="docutils literal notranslate"><span class="pre">resolve_score_path()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.save_config"><code class="docutils literal notranslate"><span class="pre">save_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.set_config_value"><code class="docutils literal notranslate"><span class="pre">set_config_value()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo.html#antescofo.to_osc_value"><code class="docutils literal notranslate"><span class="pre">to_osc_value()</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/client.html">antescofo.client</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/client.html#antescofo.client.AntescofoClient"><code class="docutils literal notranslate"><span class="pre">AntescofoClient</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/constants.html">antescofo.constants</a></li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/events.html">antescofo.events</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/events.html#antescofo.events.ActionTraceEvent"><code class="docutils literal notranslate"><span class="pre">ActionTraceEvent</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/events.html#antescofo.events.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/events.html#antescofo.events.EventDispatcher"><code class="docutils literal notranslate"><span class="pre">EventDispatcher</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/events.html#antescofo.events.EventType"><code class="docutils literal notranslate"><span class="pre">EventType</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/exceptions.html">antescofo.exceptions</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/exceptions.html#antescofo.exceptions.AntescofoException"><code class="docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/exceptions.html#antescofo.exceptions.ConnectionError"><code class="docutils literal notranslate"><span class="pre">ConnectionError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/exceptions.html#antescofo.exceptions.InvalidMessageError"><code class="docutils literal notranslate"><span class="pre">InvalidMessageError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/exceptions.html#antescofo.exceptions.OSCError"><code class="docutils literal notranslate"><span class="pre">OSCError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/exceptions.html#antescofo.exceptions.ScoreError"><code class="docutils literal notranslate"><span class="pre">ScoreError</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/exceptions.html#antescofo.exceptions.TimeoutError"><code class="docutils literal notranslate"><span class="pre">TimeoutError</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/osc.html">antescofo.osc</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/osc.html#antescofo.osc.OSCCommunicator"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/score.html">antescofo.score</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/score.html#antescofo.score.ScoreBuilder"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/score.html#antescofo.score.ScoreFile"><code class="docutils literal notranslate"><span class="pre">ScoreFile</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/simple_antescofo_score_generator.html">antescofo.simple_antescofo_score_generator</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/simple_antescofo_score_generator.html#antescofo.simple_antescofo_score_generator.generate_score"><code class="docutils literal notranslate"><span class="pre">generate_score()</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/types.html">antescofo.types</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/types.html#antescofo.types.Map"><code class="docutils literal notranslate"><span class="pre">Map</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/types.html#antescofo.types.Tab"><code class="docutils literal notranslate"><span class="pre">Tab</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/types.html#antescofo.types.from_osc_value"><code class="docutils literal notranslate"><span class="pre">from_osc_value()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/types.html#antescofo.types.to_osc_value"><code class="docutils literal notranslate"><span class="pre">to_osc_value()</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/util.html">antescofo.util</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.ensure_config_dir"><code class="docutils literal notranslate"><span class="pre">ensure_config_dir()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.get_config_value"><code class="docutils literal notranslate"><span class="pre">get_config_value()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.get_pd_patch_path"><code class="docutils literal notranslate"><span class="pre">get_pd_patch_path()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.init_config"><code class="docutils literal notranslate"><span class="pre">init_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.load_config"><code class="docutils literal notranslate"><span class="pre">load_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.print_config"><code class="docutils literal notranslate"><span class="pre">print_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.resolve_score_path"><code class="docutils literal notranslate"><span class="pre">resolve_score_path()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.save_config"><code class="docutils literal notranslate"><span class="pre">save_config()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/util.html#antescofo.util.set_config_value"><code class="docutils literal notranslate"><span class="pre">set_config_value()</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip.html">antescofo.wip</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip.html#antescofo.wip.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip.html#antescofo.wip.PlayableScoreBuilder"><code class="docutils literal notranslate"><span class="pre">PlayableScoreBuilder</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip.html#antescofo.wip.SimpleScorePlayer"><code class="docutils literal notranslate"><span class="pre">SimpleScorePlayer</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip.html#antescofo.wip.create_custom_player"><code class="docutils literal notranslate"><span class="pre">create_custom_player()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip.html#antescofo.wip.play_with_audio"><code class="docutils literal notranslate"><span class="pre">play_with_audio()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip.html#antescofo.wip.play_with_midi"><code class="docutils literal notranslate"><span class="pre">play_with_midi()</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/audio.html">antescofo.wip.audio</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip/audio.html#antescofo.wip.audio.create_custom_player"><code class="docutils literal notranslate"><span class="pre">create_custom_player()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip/audio.html#antescofo.wip.audio.play_with_audio"><code class="docutils literal notranslate"><span class="pre">play_with_audio()</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip/audio.html#antescofo.wip.audio.play_with_midi"><code class="docutils literal notranslate"><span class="pre">play_with_midi()</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/builder.html">antescofo.wip.builder</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip/builder.html#antescofo.wip.builder.PlayableScoreBuilder"><code class="docutils literal notranslate"><span class="pre">PlayableScoreBuilder</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/events.html">antescofo.wip.events</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip/events.html#antescofo.wip.events.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="module_docs/antescofo/wip/player.html">antescofo.wip.player</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="module_docs/antescofo/wip/player.html#antescofo.wip.player.SimpleScorePlayer"><code class="docutils literal notranslate"><span class="pre">SimpleScorePlayer</span></code></a></li>
-</ul>
-</li>
-</ul>
-</div>
-</section>
-<section id="indices-and-tables">
-<h1>Indices and tables<a class="headerlink" href="#indices-and-tables" title="Link to this heading"></a></h1>
-<ul class="simple">
-<li><p><a class="reference internal" href="genindex.html"><span class="std std-ref">Index</span></a></p></li>
-<li><p><a class="reference internal" href="py-modindex.html"><span class="std std-ref">Module Index</span></a></p></li>
-<li><p><a class="reference internal" href="search.html"><span class="std std-ref">Search Page</span></a></p></li>
-</ul>
-<p>Release: 0.1.2</p>
-<p>Last change: Jul 24, 2026</p>
-</section>
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
 
-           </div>
-          </div>
-          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="module_docs/antescofo.html" class="btn btn-neutral float-right" title="antescofo" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
     </div>
+    <div class="header-center">
+      <a href="#"><div class="brand">antescofo</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="#">
+  
+  <span class="sidebar-brand-text">antescofo</span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="api.html">API reference</a><input aria-label="Toggle navigation of API reference" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="_autosummary/antescofo.html">antescofo</a><input aria-label="Toggle navigation of antescofo" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.client.html">antescofo.client</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.constants.html">antescofo.constants</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.events.html">antescofo.events</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.exceptions.html">antescofo.exceptions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.osc.html">antescofo.osc</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.score.html">antescofo.score</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.simple_antescofo_score_generator.html">antescofo.simple_antescofo_score_generator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.types.html">antescofo.types</a></li>
+<li class="toctree-l3"><a class="reference internal" href="_autosummary/antescofo.util.html">antescofo.util</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="_autosummary/antescofo.wip.html">antescofo.wip</a><input aria-label="Toggle navigation of antescofo.wip" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="_autosummary/antescofo.wip.audio.html">antescofo.wip.audio</a></li>
+<li class="toctree-l4"><a class="reference internal" href="_autosummary/antescofo.wip.builder.html">antescofo.wip.builder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="_autosummary/antescofo.wip.events.html">antescofo.wip.events</a></li>
+<li class="toctree-l4"><a class="reference internal" href="_autosummary/antescofo.wip.player.html">antescofo.wip.player</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
 
-  <hr/>
+</div>
+</div>
 
-  <div role="contentinfo">
-    <p></p>
-  </div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="_sources/index.md.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <!-- generated by epythet -->
+<section id="antescofo-python-interface">
+<h1>Antescofo Python Interface<a class="headerlink" href="#antescofo-python-interface" title="Link to this heading">¶</a></h1>
+<p>A comprehensive Python library for communicating with and controlling <a class="reference external" href="https://antescofo-doc.ircam.fr/">Antescofo</a>, the score following and synchronous programming language for music developed at IRCAM.</p>
+<section id="features">
+<h2>Features<a class="headerlink" href="#features" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>OSC Communication</strong>: Send and receive OSC messages to/from Antescofo instances</p></li>
+<li><p><strong>Transport Control</strong>: Load scores, start/stop playback, control tempo, navigate events</p></li>
+<li><p><strong>Event System</strong>: Subscribe to and handle events from Antescofo (tempo changes, beat positions, action traces, etc.)</p></li>
+<li><p><strong>Score Generation</strong>: Programmatically create and manipulate Antescofo score files</p></li>
+<li><p><strong>Data Types</strong>: Python representations of Antescofo data structures (Tabs, Maps)</p></li>
+<li><p><strong>Type-Safe</strong>: Well-typed API with comprehensive error handling</p></li>
+<li><p><strong>Easy to Use</strong>: Pythonic interface with context manager support</p></li>
+</ul>
+</section>
+<section id="installation">
+<h2>Installation<a class="headerlink" href="#installation" title="Link to this heading">¶</a></h2>
+<section id="prerequisites">
+<h3>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading">¶</a></h3>
+<p><strong>Important</strong>: This Python library is a <strong>client</strong> that communicates with Antescofo. You must have Antescofo itself running before you can use this library.</p>
+<p>You need one of the following:</p>
+<ul class="simple">
+<li><p><strong>Antescofo for Max/MSP</strong>: The <code class="docutils literal notranslate"><span class="pre">antescofo~</span></code> external object in Max/MSP</p></li>
+<li><p><strong>Antescofo for PureData</strong>: The <code class="docutils literal notranslate"><span class="pre">antescofo</span></code> external in PureData</p></li>
+<li><p><strong>Antescofo Standalone</strong>: The standalone Antescofo application</p></li>
+</ul>
+<p>Download Antescofo from <a class="reference external" href="https://forum.ircam.fr/projects/detail/antescofo/">IRCAM Forum</a> or see the <a class="reference external" href="https://antescofo-doc.ircam.fr/">official documentation</a>.</p>
+</section>
+<section id="installing-the-python-client">
+<h3>Installing the Python Client<a class="headerlink" href="#installing-the-python-client" title="Link to this heading">¶</a></h3>
+<section id="from-pypi-when-published">
+<h4>From PyPI (when published)<a class="headerlink" href="#from-pypi-when-published" title="Link to this heading">¶</a></h4>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>antescofo
+</pre></div>
+</div>
+</section>
+<section id="from-source">
+<h4>From Source<a class="headerlink" href="#from-source" title="Link to this heading">¶</a></h4>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/thorwhalen/antescofo.git
+<span class="nb">cd</span><span class="w"> </span>antescofo
+pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span>.
+</pre></div>
+</div>
+</section>
+</section>
+<section id="python-dependencies">
+<h3>Python Dependencies<a class="headerlink" href="#python-dependencies" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>Python &gt;= 3.10</p></li>
+<li><p>python-osc &gt;= 1.8.0</p></li>
+</ul>
+</section>
+<section id="verifying-your-setup">
+<h3>Verifying Your Setup<a class="headerlink" href="#verifying-your-setup" title="Link to this heading">¶</a></h3>
+<p>Before using this Python library:</p>
+<ol class="arabic simple">
+<li><p><strong>Start Antescofo</strong> (Max/MSP, PureData, or standalone)</p></li>
+<li><p><strong>Configure OSC ports</strong> in Antescofo:</p>
+<ul class="simple">
+<li><p>Default Antescofo receive port: 5678</p></li>
+<li><p>Default Ascograph port: 6789 (for receiving events)</p></li>
+</ul>
+</li>
+<li><p><strong>Test the connection</strong> with the Python client (see Quick Start below)</p></li>
+</ol>
+<p>If you get connection errors, verify that:</p>
+<ul class="simple">
+<li><p>Antescofo is running</p></li>
+<li><p>The ports match between Antescofo and your Python code</p></li>
+<li><p>No firewall is blocking localhost connections</p></li>
+</ul>
+</section>
+</section>
+<section id="quick-start">
+<h2>Quick Start<a class="headerlink" href="#quick-start" title="Link to this heading">¶</a></h2>
+<section id="basic-control">
+<h3>Basic Control<a class="headerlink" href="#basic-control" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">AntescofoClient</span>
 
-  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
-    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
-    provided by <a href="https://readthedocs.org">Read the Docs</a>.
-   
+<span class="c1"># Create and connect to Antescofo</span>
+<span class="k">with</span> <span class="n">AntescofoClient</span><span class="p">(</span><span class="n">host</span><span class="o">=</span><span class="s2">"localhost"</span><span class="p">,</span> <span class="n">port</span><span class="o">=</span><span class="mi">5678</span><span class="p">)</span> <span class="k">as</span> <span class="n">client</span><span class="p">:</span>
+    <span class="c1"># Load a score</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">load_score</span><span class="p">(</span><span class="s2">"path/to/score.asco.txt"</span><span class="p">)</span>
 
-</footer>
+    <span class="c1"># Start playback</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+
+    <span class="c1"># Set tempo</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">set_tempo</span><span class="p">(</span><span class="mi">120</span><span class="p">)</span>
+
+    <span class="c1"># Wait for some time</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">wait</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+
+    <span class="c1"># Stop playback</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">stop</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="event-listening">
+<h3>Event Listening<a class="headerlink" href="#event-listening" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">AntescofoClient</span><span class="p">,</span> <span class="n">EventType</span>
+
+<span class="c1"># Create client with receive port to get events</span>
+<span class="n">client</span> <span class="o">=</span> <span class="n">AntescofoClient</span><span class="p">(</span>
+    <span class="n">host</span><span class="o">=</span><span class="s2">"localhost"</span><span class="p">,</span>
+    <span class="n">port</span><span class="o">=</span><span class="mi">5678</span><span class="p">,</span>
+    <span class="n">receive_port</span><span class="o">=</span><span class="mi">9999</span><span class="p">,</span>  <span class="c1"># Port to receive events on</span>
+<span class="p">)</span>
+
+
+<span class="c1"># Define event handlers</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">on_tempo_change</span><span class="p">(</span><span class="n">event</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Tempo changed to: </span><span class="si">{</span><span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">on_beat_position</span><span class="p">(</span><span class="n">event</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Beat position: </span><span class="si">{</span><span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+
+<span class="c1"># Connect and subscribe</span>
+<span class="n">client</span><span class="o">.</span><span class="n">connect</span><span class="p">()</span>
+<span class="n">client</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="n">EventType</span><span class="o">.</span><span class="n">TEMPO</span><span class="p">,</span> <span class="n">on_tempo_change</span><span class="p">)</span>
+<span class="n">client</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="n">EventType</span><span class="o">.</span><span class="n">BEAT_POSITION</span><span class="p">,</span> <span class="n">on_beat_position</span><span class="p">)</span>
+
+<span class="c1"># Start playback</span>
+<span class="n">client</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+
+<span class="c1"># Keep running to receive events</span>
+<span class="k">try</span><span class="p">:</span>
+    <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+        <span class="n">client</span><span class="o">.</span><span class="n">wait</span><span class="p">(</span><span class="mf">0.1</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">KeyboardInterrupt</span><span class="p">:</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">stop</span><span class="p">()</span>
+    <span class="n">client</span><span class="o">.</span><span class="n">disconnect</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="score-generation">
+<h3>Score Generation<a class="headerlink" href="#score-generation" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScoreBuilder</span>
+
+<span class="c1"># Build a score programmatically</span>
+<span class="n">builder</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">ScoreBuilder</span><span class="p">()</span>
+    <span class="o">.</span><span class="n">comment</span><span class="p">(</span><span class="s2">"My Generated Score"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">event</span><span class="p">(</span><span class="s2">"NOTE"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"C4 60"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">action</span><span class="p">(</span><span class="s1">'print "Hello from C4"'</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">event</span><span class="p">(</span><span class="s2">"NOTE"</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">"D4 62"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">action</span><span class="p">(</span><span class="s2">"$tempo := 120"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">event</span><span class="p">(</span><span class="s2">"NOTE"</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">"E4 64"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">action</span><span class="p">(</span><span class="s1">'print "Finished!"'</span><span class="p">)</span>
+<span class="p">)</span>
+
+<span class="c1"># Save to file</span>
+<span class="n">builder</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"generated_score.asco.txt"</span><span class="p">)</span>
+
+<span class="c1"># Or get the score object</span>
+<span class="n">score</span> <span class="o">=</span> <span class="n">builder</span><span class="o">.</span><span class="n">get_score</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="documentation">
+<h2>Documentation<a class="headerlink" href="#documentation" title="Link to this heading">¶</a></h2>
+<section id="antescofoclient">
+<h3>AntescofoClient<a class="headerlink" href="#antescofoclient" title="Link to this heading">¶</a></h3>
+<p>The main interface for controlling Antescofo.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">client</span> <span class="o">=</span> <span class="n">AntescofoClient</span><span class="p">(</span>
+    <span class="n">host</span><span class="o">=</span><span class="s2">"localhost"</span><span class="p">,</span>  <span class="c1"># Antescofo host</span>
+    <span class="n">port</span><span class="o">=</span><span class="mi">5678</span><span class="p">,</span>  <span class="c1"># Port to send messages to</span>
+    <span class="n">receive_port</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>  <span class="c1"># Port to receive events (optional)</span>
+    <span class="n">auto_connect</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>  <span class="c1"># Auto-connect on initialization</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<section id="transport-control-methods">
+<h4>Transport Control Methods<a class="headerlink" href="#transport-control-methods" title="Link to this heading">¶</a></h4>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">connect()</span></code> - Connect to Antescofo</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">disconnect()</span></code> - Disconnect from Antescofo</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">load_score(filepath)</span></code> - Load a score file</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">start()</span></code> - Start playback</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">stop()</span></code> - Stop playback</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pause()</span></code> - Pause playback</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">resume()</span></code> - Resume paused playback</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">next_event()</span></code> - Skip to next event</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">prev_event()</span></code> - Go to previous event</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">set_tempo(bpm)</span></code> - Set tempo in BPM</p></li>
+</ul>
+</section>
+<section id="event-subscription">
+<h4>Event Subscription<a class="headerlink" href="#event-subscription" title="Link to this heading">¶</a></h4>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">on(event_type,</span> <span class="pre">handler)</span></code> - Subscribe to events</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">off(event_type,</span> <span class="pre">handler)</span></code> - Unsubscribe from events</p></li>
+</ul>
+</section>
+<section id="osc-communication">
+<h4>OSC Communication<a class="headerlink" href="#osc-communication" title="Link to this heading">¶</a></h4>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">send_osc(address,</span> <span class="pre">*args)</span></code> - Send OSC message</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">enable_osc_communication(enable=True)</span></code> - Enable/disable OSC</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">configure_ascograph(host,</span> <span class="pre">port)</span></code> - Configure Ascograph connection</p></li>
+</ul>
+</section>
+</section>
+<section id="event-types">
+<h3>Event Types<a class="headerlink" href="#event-types" title="Link to this heading">¶</a></h3>
+<p>Available event types:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.STOP</span></code> - Playback stopped</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.BEAT_POSITION</span></code> - Beat position update</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.RNOW</span></code> - Relative time update</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.TEMPO</span></code> - Tempo change</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.PITCH</span></code> - Pitch detection</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.ACTION_TRACE</span></code> - Action execution trace</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">EventType.LOAD_SCORE</span></code> - Score loaded</p></li>
+</ul>
+</section>
+<section id="data-types">
+<h3>Data Types<a class="headerlink" href="#data-types" title="Link to this heading">¶</a></h3>
+<section id="tab-array-list">
+<h4>Tab (Array/List)<a class="headerlink" href="#tab-array-list" title="Link to this heading">¶</a></h4>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">Tab</span>
+
+<span class="c1"># Create a tab</span>
+<span class="n">tab</span> <span class="o">=</span> <span class="n">Tab</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">])</span>
+
+<span class="c1"># Access elements</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">tab</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>  <span class="c1"># 1</span>
+
+<span class="c1"># Append</span>
+<span class="n">tab</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+
+<span class="c1"># Convert to/from list</span>
+<span class="n">lst</span> <span class="o">=</span> <span class="n">tab</span><span class="o">.</span><span class="n">to_list</span><span class="p">()</span>
+<span class="n">tab2</span> <span class="o">=</span> <span class="n">Tab</span><span class="o">.</span><span class="n">from_list</span><span class="p">([</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">30</span><span class="p">])</span>
+</pre></div>
+</div>
+</section>
+<section id="map-dictionary">
+<h4>Map (Dictionary)<a class="headerlink" href="#map-dictionary" title="Link to this heading">¶</a></h4>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">Map</span>
+
+<span class="c1"># Create a map</span>
+<span class="n">m</span> <span class="o">=</span> <span class="n">Map</span><span class="p">({</span><span class="s2">"tempo"</span><span class="p">:</span> <span class="mi">120</span><span class="p">,</span> <span class="s2">"volume"</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">})</span>
+
+<span class="c1"># Access values</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s2">"tempo"</span><span class="p">])</span>  <span class="c1"># 120</span>
+
+<span class="c1"># Set values</span>
+<span class="n">m</span><span class="p">[</span><span class="s2">"pitch"</span><span class="p">]</span> <span class="o">=</span> <span class="mi">440</span>
+
+<span class="c1"># Convert to/from dict</span>
+<span class="n">d</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">to_dict</span><span class="p">()</span>
+<span class="n">m2</span> <span class="o">=</span> <span class="n">Map</span><span class="o">.</span><span class="n">from_dict</span><span class="p">({</span><span class="s2">"key"</span><span class="p">:</span> <span class="s2">"value"</span><span class="p">})</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="id1">
+<h3>Score Generation<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h3>
+<section id="scorefile">
+<h4>ScoreFile<a class="headerlink" href="#scorefile" title="Link to this heading">¶</a></h4>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScoreFile</span>
+
+<span class="c1"># Create a new score</span>
+<span class="n">score</span> <span class="o">=</span> <span class="n">ScoreFile</span><span class="p">()</span>
+
+<span class="c1"># Add content</span>
+<span class="n">score</span><span class="o">.</span><span class="n">add_comment</span><span class="p">(</span><span class="s2">"My Score"</span><span class="p">)</span>
+<span class="n">score</span><span class="o">.</span><span class="n">add_event</span><span class="p">(</span><span class="s2">"NOTE"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"C4 60"</span><span class="p">)</span>
+<span class="n">score</span><span class="o">.</span><span class="n">add_action</span><span class="p">(</span><span class="s1">'print "Hello"'</span><span class="p">)</span>
+
+<span class="c1"># Insert other files</span>
+<span class="n">score</span><span class="o">.</span><span class="n">insert_file</span><span class="p">(</span><span class="s2">"library.asco.txt"</span><span class="p">)</span>
+<span class="n">score</span><span class="o">.</span><span class="n">insert_file_once</span><span class="p">(</span><span class="s2">"utilities.asco.txt"</span><span class="p">)</span>
+
+<span class="c1"># Add conditionals</span>
+<span class="n">score</span><span class="o">.</span><span class="n">add_conditional</span><span class="p">(</span><span class="s2">"@arch_darwin"</span><span class="p">,</span> <span class="s1">'print "macOS"'</span><span class="p">,</span> <span class="s1">'print "Other OS"'</span><span class="p">)</span>
+
+<span class="c1"># Save</span>
+<span class="n">score</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"myscore.asco.txt"</span><span class="p">)</span>
+
+<span class="c1"># Load existing score</span>
+<span class="n">loaded</span> <span class="o">=</span> <span class="n">ScoreFile</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">"existing.asco.txt"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="scorebuilder">
+<h4>ScoreBuilder<a class="headerlink" href="#scorebuilder" title="Link to this heading">¶</a></h4>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScoreBuilder</span>
+
+<span class="c1"># Use builder pattern for fluent API</span>
+<span class="n">builder</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="n">ScoreBuilder</span><span class="p">()</span>
+    <span class="o">.</span><span class="n">comment</span><span class="p">(</span><span class="s2">"Generated Score"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">event</span><span class="p">(</span><span class="s2">"NOTE"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"C4 60"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">action</span><span class="p">(</span><span class="s1">'print "Hello"'</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="s2">"library.asco.txt"</span><span class="p">)</span>
+    <span class="o">.</span><span class="n">raw</span><span class="p">(</span><span class="s2">"@global $x := 42"</span><span class="p">)</span>  <span class="c1"># Add raw line</span>
+<span class="p">)</span>
+
+<span class="n">builder</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"output.asco.txt"</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+</section>
+</section>
+<section id="examples">
+<h2>Examples<a class="headerlink" href="#examples" title="Link to this heading">¶</a></h2>
+<p>See the <code class="docutils literal notranslate"><span class="pre">examples/</span></code> directory for complete examples:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">basic_control.py</span></code> - Basic playback control</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">event_listening.py</span></code> - Event subscription and handling</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">score_generation.py</span></code> - Programmatic score creation</p></li>
+</ul>
+</section>
+<section id="running-tests">
+<h2>Running Tests<a class="headerlink" href="#running-tests" title="Link to this heading">¶</a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># Install dev dependencies</span>
+pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span><span class="s2">".[dev]"</span>
+
+<span class="c1"># Run tests</span>
+pytest
+
+<span class="c1"># Run with coverage</span>
+pytest<span class="w"> </span>--cov<span class="o">=</span>antescofo<span class="w"> </span>--cov-report<span class="o">=</span>html
+</pre></div>
+</div>
+</section>
+<section id="architecture">
+<h2>Architecture<a class="headerlink" href="#architecture" title="Link to this heading">¶</a></h2>
+<p>The library is organized into several modules:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">client.py</span></code> - High-level <code class="docutils literal notranslate"><span class="pre">AntescofoClient</span></code> interface</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">osc.py</span></code> - OSC communication layer using python-osc</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">events.py</span></code> - Event system and dispatcher</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">types.py</span></code> - Data type mappings (Tab, Map, etc.)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">score.py</span></code> - Score file reading/writing/generation</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">constants.py</span></code> - Constants and message types</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">exceptions.py</span></code> - Custom exceptions</p></li>
+</ul>
+</section>
+<section id="requirements">
+<h2>Requirements<a class="headerlink" href="#requirements" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><strong>Antescofo</strong>: You need a running Antescofo instance (Max/MSP external, PureData external, or standalone)</p></li>
+<li><p><strong>OSC Setup</strong>: Configure Antescofo to communicate via OSC</p>
+<ul>
+<li><p>Default Antescofo port: 5678</p></li>
+<li><p>Default Ascograph port: 6789</p></li>
+</ul>
+</li>
+</ul>
+</section>
+<section id="antescofo-resources">
+<h2>Antescofo Resources<a class="headerlink" href="#antescofo-resources" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://antescofo-doc.ircam.fr/">Antescofo Documentation</a></p></li>
+<li><p><a class="reference external" href="https://forum.ircam.fr/projects/detail/antescofo/">IRCAM Forum</a></p></li>
+<li><p><a class="reference external" href="https://antescofo-doc.ircam.fr/Library/Functions/00intro/">Function Library</a></p></li>
+<li><p><a class="reference external" href="https://antescofo-doc.ircam.fr/Reference/osc_internals/">OSC Protocol</a></p></li>
+</ul>
+</section>
+<section id="contributing">
+<h2>Contributing<a class="headerlink" href="#contributing" title="Link to this heading">¶</a></h2>
+<p>Contributions are welcome! Please feel free to submit a Pull Request.</p>
+</section>
+<section id="license">
+<h2>License<a class="headerlink" href="#license" title="Link to this heading">¶</a></h2>
+<p>MIT License - see LICENSE file for details</p>
+</section>
+<section id="authors">
+<h2>Authors<a class="headerlink" href="#authors" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Antescofo Python Interface Contributors</p></li>
+</ul>
+</section>
+<section id="acknowledgments">
+<h2>Acknowledgments<a class="headerlink" href="#acknowledgments" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Antescofo was developed by Arshia Cont and the team at IRCAM</p></li>
+<li><p>This Python interface is an independent project to facilitate Python integration</p></li>
+</ul>
+<p class="epythet-aggregates">This documentation as a single file: <a href="antescofo.md">antescofo.md</a> (Markdown, for agents).</p>
+<div class="toctree-wrapper compound">
+</div>
+</section>
+</section>
+
+<p class="epythet-provenance" style="font-size:.8em;opacity:.65;margin-top:2.5em;text-align:right">built 2026-12-24 05:37 UTC from <a href="https://github.com/thorwhalen/antescofo/commit/fa07e32f3c5e2aac3898e5bcc6d8280e367b8dbb">fa07e32</a> (main) · antescofo 0.1.4 · <a href="about-this-build.html">about this build</a></p>
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="api.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">API reference</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            Made with 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Antescofo Python Interface</a><ul>
+<li><a class="reference internal" href="#features">Features</a></li>
+<li><a class="reference internal" href="#installation">Installation</a><ul>
+<li><a class="reference internal" href="#prerequisites">Prerequisites</a></li>
+<li><a class="reference internal" href="#installing-the-python-client">Installing the Python Client</a><ul>
+<li><a class="reference internal" href="#from-pypi-when-published">From PyPI (when published)</a></li>
+<li><a class="reference internal" href="#from-source">From Source</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#python-dependencies">Python Dependencies</a></li>
+<li><a class="reference internal" href="#verifying-your-setup">Verifying Your Setup</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#quick-start">Quick Start</a><ul>
+<li><a class="reference internal" href="#basic-control">Basic Control</a></li>
+<li><a class="reference internal" href="#event-listening">Event Listening</a></li>
+<li><a class="reference internal" href="#score-generation">Score Generation</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#documentation">Documentation</a><ul>
+<li><a class="reference internal" href="#antescofoclient">AntescofoClient</a><ul>
+<li><a class="reference internal" href="#transport-control-methods">Transport Control Methods</a></li>
+<li><a class="reference internal" href="#event-subscription">Event Subscription</a></li>
+<li><a class="reference internal" href="#osc-communication">OSC Communication</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#event-types">Event Types</a></li>
+<li><a class="reference internal" href="#data-types">Data Types</a><ul>
+<li><a class="reference internal" href="#tab-array-list">Tab (Array/List)</a></li>
+<li><a class="reference internal" href="#map-dictionary">Map (Dictionary)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#id1">Score Generation</a><ul>
+<li><a class="reference internal" href="#scorefile">ScoreFile</a></li>
+<li><a class="reference internal" href="#scorebuilder">ScoreBuilder</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#examples">Examples</a></li>
+<li><a class="reference internal" href="#running-tests">Running Tests</a></li>
+<li><a class="reference internal" href="#architecture">Architecture</a></li>
+<li><a class="reference internal" href="#requirements">Requirements</a></li>
+<li><a class="reference internal" href="#antescofo-resources">Antescofo Resources</a></li>
+<li><a class="reference internal" href="#contributing">Contributing</a></li>
+<li><a class="reference internal" href="#license">License</a></li>
+<li><a class="reference internal" href="#authors">Authors</a></li>
+<li><a class="reference internal" href="#acknowledgments">Acknowledgments</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
         </div>
       </div>
-    </section>
+      
+      
+    </aside>
   </div>
-  <script>
-      jQuery(function () {
-          SphinxRtdTheme.Navigation.enable(true);
-      });
-  </script> 
-
-</body>
+</div><script src="_static/documentation_options.js?v=f024b623"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=fd10adb8"></script>
+    </body>
 </html>

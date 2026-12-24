@@ -1,0 +1,15 @@
+antescofo.events
+================
+
+.. automodule:: antescofo.events
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      ActionTraceEvent
+      Event
+      EventDispatcher
+      EventType
+   

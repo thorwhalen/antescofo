@@ -1,0 +1,20 @@
+antescofo.util
+==============
+
+.. automodule:: antescofo.util
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      ensure_config_dir
+      get_config_value
+      get_pd_patch_path
+      init_config
+      load_config
+      print_config
+      resolve_score_path
+      save_config
+      set_config_value
+   

@@ -1,0 +1,12 @@
+antescofo.osc
+=============
+
+.. automodule:: antescofo.osc
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      OSCCommunicator
+   

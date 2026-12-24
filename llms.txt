@@ -1,0 +1,32 @@
+# antescofo
+
+> A Python interface for Antescofo, the score following and synchronous programming language for music
+
+## Pages
+
+- [Antescofo Python Interface](index.html.md): A comprehensive Python library for communicating with and controlling Antescofo, the score following...
+- [API reference](api.html.md): | antescofo | Antescofo Python Interface |
+- [antescofo](_autosummary/antescofo.html.md): Antescofo Python Interface
+- [antescofo.client](_autosummary/antescofo.client.html.md): High-level client interface for Antescofo.
+- [antescofo.constants](_autosummary/antescofo.constants.html.md): Constants for Antescofo communication.
+- [antescofo.events](_autosummary/antescofo.events.html.md): Event handling system for Antescofo.
+- [antescofo.exceptions](_autosummary/antescofo.exceptions.html.md): Custom exceptions for the Antescofo Python interface.
+- [antescofo.osc](_autosummary/antescofo.osc.html.md): OSC (Open Sound Control) communication layer for Antescofo.
+- [antescofo.score](_autosummary/antescofo.score.html.md): Antescofo score file handling.
+- [antescofo.simple_antescofo_score_generator](_autosummary/antescofo.simple_antescofo_score_generator.html.md): Utility script to generate a simple Antescofo score file for the demo.
+- [antescofo.types](_autosummary/antescofo.types.html.md): Data type mappings between Python and Antescofo.
+- [antescofo.util](_autosummary/antescofo.util.html.md): Configuration management and utilities for Antescofo.
+- [antescofo.wip](_autosummary/antescofo.wip.html.md): WIP (Work In Progress) - Python-native Antescofo alternative.
+- [antescofo.wip.audio](_autosummary/antescofo.wip.audio.html.md): Audio playback backends for SimpleScorePlayer.
+- [antescofo.wip.builder](_autosummary/antescofo.wip.builder.html.md): Score builder for creating playable scores.
+- [antescofo.wip.events](_autosummary/antescofo.wip.events.html.md): Event representation for score playback.
+- [antescofo.wip.player](_autosummary/antescofo.wip.player.html.md): Simple score player - Python-native alternative to Antescofo playback.
+- [About this build](about-this-build.html.md): This documentation was built on 2026-12-24 05:37 UTC from commit fa07e32 on branch main, for antesco...
+
+## Optional
+
+- [antescofo.md](antescofo.md): Complete documentation in a single file.
+
+## Build
+
+- [build_info.json](build_info.json): build provenance (commit, version, tool versions, whether the docs match the package)

@@ -1,0 +1,25 @@
+# antescofo
+
+> A Python interface for Antescofo, the score following and synchronous programming language for music
+
+## Pages in this subsection
+
+- [antescofo](antescofo.html.md): Antescofo Python Interface
+- [antescofo.client](antescofo.client.html.md): High-level client interface for Antescofo.
+- [antescofo.constants](antescofo.constants.html.md): Constants for Antescofo communication.
+- [antescofo.events](antescofo.events.html.md): Event handling system for Antescofo.
+- [antescofo.exceptions](antescofo.exceptions.html.md): Custom exceptions for the Antescofo Python interface.
+- [antescofo.osc](antescofo.osc.html.md): OSC (Open Sound Control) communication layer for Antescofo.
+- [antescofo.score](antescofo.score.html.md): Antescofo score file handling.
+- [antescofo.simple_antescofo_score_generator](antescofo.simple_antescofo_score_generator.html.md): Utility script to generate a simple Antescofo score file for the demo.
+- [antescofo.types](antescofo.types.html.md): Data type mappings between Python and Antescofo.
+- [antescofo.util](antescofo.util.html.md): Configuration management and utilities for Antescofo.
+- [antescofo.wip](antescofo.wip.html.md): WIP (Work In Progress) - Python-native Antescofo alternative.
+- [antescofo.wip.audio](antescofo.wip.audio.html.md): Audio playback backends for SimpleScorePlayer.
+- [antescofo.wip.builder](antescofo.wip.builder.html.md): Score builder for creating playable scores.
+- [antescofo.wip.events](antescofo.wip.events.html.md): Event representation for score playback.
+- [antescofo.wip.player](antescofo.wip.player.html.md): Simple score player - Python-native alternative to Antescofo playback.
+
+## Optional
+
+- [Top-level llms.txt](../llms.txt): Complete documentation index.

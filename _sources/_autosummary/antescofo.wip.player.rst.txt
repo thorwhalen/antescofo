@@ -1,0 +1,12 @@
+antescofo.wip.player
+====================
+
+.. automodule:: antescofo.wip.player
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      SimpleScorePlayer
+   

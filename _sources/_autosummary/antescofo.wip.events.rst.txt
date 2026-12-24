@@ -1,0 +1,12 @@
+antescofo.wip.events
+====================
+
+.. automodule:: antescofo.wip.events
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      Event
+   

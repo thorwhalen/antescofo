@@ -1,0 +1,14 @@
+antescofo.wip.audio
+===================
+
+.. automodule:: antescofo.wip.audio
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      create_custom_player
+      play_with_audio
+      play_with_midi
+   

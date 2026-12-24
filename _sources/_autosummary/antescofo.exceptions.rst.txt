@@ -1,0 +1,17 @@
+antescofo.exceptions
+====================
+
+.. automodule:: antescofo.exceptions
+
+   
+   .. rubric:: Exceptions
+
+   .. autosummary::
+   
+      AntescofoException
+      ConnectionError
+      InvalidMessageError
+      OSCError
+      ScoreError
+      TimeoutError
+   

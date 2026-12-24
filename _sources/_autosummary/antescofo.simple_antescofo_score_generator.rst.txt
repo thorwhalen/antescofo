@@ -1,0 +1,12 @@
+antescofo.simple\_antescofo\_score\_generator
+=============================================
+
+.. automodule:: antescofo.simple_antescofo_score_generator
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      generate_score
+   

@@ -1,0 +1,20 @@
+antescofo.types
+===============
+
+.. automodule:: antescofo.types
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      from_osc_value
+      to_osc_value
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      Map
+      Tab
+   

@@ -1,0 +1,12 @@
+antescofo.client
+================
+
+.. automodule:: antescofo.client
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      AntescofoClient
+   

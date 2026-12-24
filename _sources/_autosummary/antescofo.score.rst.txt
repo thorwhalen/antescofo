@@ -1,0 +1,13 @@
+antescofo.score
+===============
+
+.. automodule:: antescofo.score
+
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      ScoreBuilder
+      ScoreFile
+   

@@ -1,0 +1,32 @@
+antescofo.wip
+=============
+
+.. automodule:: antescofo.wip
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      play_with_audio
+      play_with_midi
+      create_custom_player
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      Event
+      SimpleScorePlayer
+      PlayableScoreBuilder
+   
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   audio
+   builder
+   events
+   player

@@ -1,4 +1,0 @@
-antescofo
-=========
-.. automodule:: antescofo
-   :members:

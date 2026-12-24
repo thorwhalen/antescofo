@@ -1,0 +1,62 @@
+﻿antescofo
+=========
+
+.. automodule:: antescofo
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      to_osc_value
+      from_osc_value
+      init_config
+      load_config
+      save_config
+      get_config_value
+      set_config_value
+      resolve_score_path
+      print_config
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      AntescofoClient
+      Event
+      EventType
+      ActionTraceEvent
+      EventDispatcher
+      OSCCommunicator
+      ScoreFile
+      ScoreBuilder
+      Tab
+      Map
+   
+   .. rubric:: Exceptions
+
+   .. autosummary::
+   
+      AntescofoException
+      ConnectionError
+      OSCError
+      ScoreError
+      TimeoutError
+      InvalidMessageError
+   
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   client
+   constants
+   events
+   exceptions
+   osc
+   score
+   simple_antescofo_score_generator
+   types
+   util
+   wip

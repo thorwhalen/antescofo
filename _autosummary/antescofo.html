@@ -1,0 +1,1569 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="alternate" type="text/markdown" href="antescofo.html.md">
+<link rel="describedby" href="../llms.txt" type="text/markdown">
+<link rel="alternate" type="text/markdown" href="antescofo.html.md">
+<link rel="describedby" href="llms.txt"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="antescofo.client" href="antescofo.client.html"><link rel="prev" title="API reference" href="../api.html">
+
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
+        <title>antescofo - antescofo</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d75fae25" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f0f0f0;
+  --color-code-foreground: black;
+  --color-brand-primary: #5a5e00;
+  --color-brand-content: #5a5e00;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #b8c056;
+  --color-brand-content: #b8c056;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #b8c056;
+  --color-brand-content: #b8c056;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">antescofo</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">antescofo</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../api.html">API reference</a><input aria-label="Toggle navigation of API reference" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2 current has-children current-page"><a class="current reference internal" href="#">antescofo</a><input aria-label="Toggle navigation of antescofo" checked="" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.client.html">antescofo.client</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.constants.html">antescofo.constants</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.events.html">antescofo.events</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.exceptions.html">antescofo.exceptions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.osc.html">antescofo.osc</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.score.html">antescofo.score</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.simple_antescofo_score_generator.html">antescofo.simple_antescofo_score_generator</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.types.html">antescofo.types</a></li>
+<li class="toctree-l3"><a class="reference internal" href="antescofo.util.html">antescofo.util</a></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="antescofo.wip.html">antescofo.wip</a><input aria-label="Toggle navigation of antescofo.wip" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="antescofo.wip.audio.html">antescofo.wip.audio</a></li>
+<li class="toctree-l4"><a class="reference internal" href="antescofo.wip.builder.html">antescofo.wip.builder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="antescofo.wip.events.html">antescofo.wip.events</a></li>
+<li class="toctree-l4"><a class="reference internal" href="antescofo.wip.player.html">antescofo.wip.player</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="../_sources/_autosummary/antescofo.rst.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="module-antescofo">
+<span id="antescofo"></span><h1>antescofo<a class="headerlink" href="#module-antescofo" title="Link to this heading">¶</a></h1>
+<p>Antescofo Python Interface</p>
+<p>A Python library for communicating with and controlling Antescofo,
+the score following and synchronous programming language for music.</p>
+<p>Basic usage:</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">antescofo</span><span class="w"> </span><span class="kn">import</span> <span class="n">AntescofoClient</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span> <span class="o">=</span> <span class="n">AntescofoClient</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">connect</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">load_score</span><span class="p">(</span><span class="s2">"myscore.asco.txt"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>For more examples, see the examples/ directory.</p>
+<p class="rubric">Functions</p>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.to_osc_value" title="antescofo.to_osc_value"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_osc_value</span></code></a>(value)</p></td>
+<td><p>Convert a Python value to an OSC-compatible value.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.from_osc_value" title="antescofo.from_osc_value"><code class="xref py py-obj docutils literal notranslate"><span class="pre">from_osc_value</span></code></a>(value)</p></td>
+<td><p>Convert an OSC value to a Python value.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.init_config" title="antescofo.init_config"><code class="xref py py-obj docutils literal notranslate"><span class="pre">init_config</span></code></a>([force])</p></td>
+<td><p>Initialize user configuration with defaults.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.load_config" title="antescofo.load_config"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_config</span></code></a>([reload])</p></td>
+<td><p>Load user configuration.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.save_config" title="antescofo.save_config"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_config</span></code></a>(config)</p></td>
+<td><p>Save configuration to file.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.get_config_value" title="antescofo.get_config_value"><code class="xref py py-obj docutils literal notranslate"><span class="pre">get_config_value</span></code></a>(key[, default])</p></td>
+<td><p>Get a specific configuration value.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.set_config_value" title="antescofo.set_config_value"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_config_value</span></code></a>(key, value)</p></td>
+<td><p>Set a specific configuration value and save.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.resolve_score_path" title="antescofo.resolve_score_path"><code class="xref py py-obj docutils literal notranslate"><span class="pre">resolve_score_path</span></code></a>(score_name)</p></td>
+<td><p>Resolve a score file path.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.print_config" title="antescofo.print_config"><code class="xref py py-obj docutils literal notranslate"><span class="pre">print_config</span></code></a>()</p></td>
+<td><p>Print the current configuration.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="rubric">Classes</p>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.AntescofoClient" title="antescofo.AntescofoClient"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AntescofoClient</span></code></a>([host, port, receive_port, ...])</p></td>
+<td><p>High-level client for controlling an Antescofo instance.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.Event" title="antescofo.Event"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Event</span></code></a>(event_type, data[, raw_address])</p></td>
+<td><p>Represents an event received from Antescofo.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.EventType" title="antescofo.EventType"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EventType</span></code></a>(*values)</p></td>
+<td><p>Types of events that can be received from Antescofo.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.ActionTraceEvent" title="antescofo.ActionTraceEvent"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ActionTraceEvent</span></code></a>(action_name, trace_type, ...)</p></td>
+<td><p>Specialized event for action traces.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.EventDispatcher" title="antescofo.EventDispatcher"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EventDispatcher</span></code></a>()</p></td>
+<td><p>Manages event subscriptions and dispatching.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.OSCCommunicator" title="antescofo.OSCCommunicator"><code class="xref py py-obj docutils literal notranslate"><span class="pre">OSCCommunicator</span></code></a>([host, send_port, receive_port])</p></td>
+<td><p>Handles OSC communication with Antescofo.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.ScoreFile" title="antescofo.ScoreFile"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ScoreFile</span></code></a>([content])</p></td>
+<td><p>Represents an Antescofo score file.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.ScoreBuilder" title="antescofo.ScoreBuilder"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a>()</p></td>
+<td><p>Builder pattern for constructing Antescofo scores programmatically.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.Tab" title="antescofo.Tab"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Tab</span></code></a>([values])</p></td>
+<td><p>Represents an Antescofo tab (array/list).</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.Map" title="antescofo.Map"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Map</span></code></a>([data])</p></td>
+<td><p>Represents an Antescofo map (associative array/dictionary).</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="rubric">Exceptions</p>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.AntescofoException" title="antescofo.AntescofoException"><code class="xref py py-obj docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></p></td>
+<td><p>Base exception for all Antescofo-related errors.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.ConnectionError" title="antescofo.ConnectionError"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ConnectionError</span></code></a></p></td>
+<td><p>Raised when connection to Antescofo fails.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.OSCError" title="antescofo.OSCError"><code class="xref py py-obj docutils literal notranslate"><span class="pre">OSCError</span></code></a></p></td>
+<td><p>Raised when OSC communication fails.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.ScoreError" title="antescofo.ScoreError"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ScoreError</span></code></a></p></td>
+<td><p>Raised when score file operations fail.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#antescofo.TimeoutError" title="antescofo.TimeoutError"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TimeoutError</span></code></a></p></td>
+<td><p>Raised when an operation times out.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#antescofo.InvalidMessageError" title="antescofo.InvalidMessageError"><code class="xref py py-obj docutils literal notranslate"><span class="pre">InvalidMessageError</span></code></a></p></td>
+<td><p>Raised when an invalid OSC message is received.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.ActionTraceEvent">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">ActionTraceEvent</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">action_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">trace_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">father_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">now</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rnow</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">message</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">raw_address</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#ActionTraceEvent"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ActionTraceEvent" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a></p>
+<p>Specialized event for action traces.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">AntescofoClient</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">host</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'localhost'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">receive_port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">auto_connect</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>High-level client for controlling an Antescofo instance.</p>
+<p>This class provides a Pythonic interface to Antescofo, allowing you to:</p>
+<ul class="simple">
+<li><p>Load and control score playback</p></li>
+<li><p>Send OSC messages</p></li>
+<li><p>Subscribe to events</p></li>
+<li><p>Control transport (start, stop, tempo, etc.)</p></li>
+</ul>
+<p class="rubric">Example</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">client</span> <span class="o">=</span> <span class="n">AntescofoClient</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">connect</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">load_score</span><span class="p">(</span><span class="s2">"myscore.asco.txt"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">set_tempo</span><span class="p">(</span><span class="mi">120</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">stop</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">disconnect</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Or use as a context manager:</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">AntescofoClient</span><span class="p">()</span> <span class="k">as</span> <span class="n">client</span><span class="p">:</span>
+<span class="gp">... </span>    <span class="n">client</span><span class="o">.</span><span class="n">load_score</span><span class="p">(</span><span class="s2">"myscore.asco.txt"</span><span class="p">)</span>
+<span class="gp">... </span>    <span class="n">client</span><span class="o">.</span><span class="n">start</span><span class="p">()</span>
+</pre></div>
+</div>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.configure_ascograph">
+<span class="sig-name descname"><span class="pre">configure_ascograph</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">host</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'localhost'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">6789</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.configure_ascograph"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.configure_ascograph" title="Link to this definition">¶</a></dt>
+<dd><p>Configure Ascograph communication.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>host</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Ascograph host</p></li>
+<li><p><strong>port</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a></span>) – Ascograph port (default: 6789)</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.connect">
+<span class="sig-name descname"><span class="pre">connect</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.connect"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.connect" title="Link to this definition">¶</a></dt>
+<dd><p>Establish connection to Antescofo.</p>
+<p>Creates the OSC communicator and starts receiving if a receive port is configured.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.disconnect">
+<span class="sig-name descname"><span class="pre">disconnect</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.disconnect"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.disconnect" title="Link to this definition">¶</a></dt>
+<dd><p>Disconnect from Antescofo.</p>
+<p>Stops receiving and cleans up resources.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.enable_incoming_osc">
+<span class="sig-name descname"><span class="pre">enable_incoming_osc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enable</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.enable_incoming_osc"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.enable_incoming_osc" title="Link to this definition">¶</a></dt>
+<dd><p>Enable or disable incoming OSC messages.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>enable</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a></span>) – Whether to enable (True) or disable (False)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.enable_osc_communication">
+<span class="sig-name descname"><span class="pre">enable_osc_communication</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">enable</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.enable_osc_communication"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.enable_osc_communication" title="Link to this definition">¶</a></dt>
+<dd><p>Enable or disable OSC communication with Ascograph/external systems.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>enable</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a></span>) – Whether to enable (True) or disable (False)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.load_score">
+<span class="sig-name descname"><span class="pre">load_score</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.load_score"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.load_score" title="Link to this definition">¶</a></dt>
+<dd><p>Load an Antescofo score file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to the score file (.asco.txt or similar)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.next_event">
+<span class="sig-name descname"><span class="pre">next_event</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.next_event"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.next_event" title="Link to this definition">¶</a></dt>
+<dd><p>Skip to the next event in the score.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.off">
+<span class="sig-name descname"><span class="pre">off</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">handler</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.off"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.off" title="Link to this definition">¶</a></dt>
+<dd><p>Unsubscribe from events.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a>, <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Type of event to unsubscribe from</p></li>
+<li><p><strong>handler</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Callable" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code></a>[[<a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a>], <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Handler to remove</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.on">
+<span class="sig-name descname"><span class="pre">on</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">handler</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.on"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.on" title="Link to this definition">¶</a></dt>
+<dd><p>Subscribe to events from Antescofo.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a>, <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Type of event to subscribe to (EventType enum or string),
+or None to subscribe to all events</p></li>
+<li><p><strong>handler</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Callable" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code></a>[[<a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a>], <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Callback function that takes an Event object</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#ValueError" title="(in Python v3.15)"><strong>ValueError</strong></a> – If the string is not the name of an event type</p>
+</dd>
+</dl>
+<p class="rubric">Example</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span><span class="w"> </span><span class="nf">on_tempo_change</span><span class="p">(</span><span class="n">event</span><span class="p">):</span>
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Tempo changed to: </span><span class="si">{</span><span class="n">event</span><span class="o">.</span><span class="n">data</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="n">EventType</span><span class="o">.</span><span class="n">TEMPO</span><span class="p">,</span> <span class="n">on_tempo_change</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="c1"># or</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">client</span><span class="o">.</span><span class="n">on</span><span class="p">(</span><span class="s2">"tempo"</span><span class="p">,</span> <span class="n">on_tempo_change</span><span class="p">)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.pause">
+<span class="sig-name descname"><span class="pre">pause</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.pause"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.pause" title="Link to this definition">¶</a></dt>
+<dd><p>Pause score playback.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.prev_event">
+<span class="sig-name descname"><span class="pre">prev_event</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.prev_event"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.prev_event" title="Link to this definition">¶</a></dt>
+<dd><p>Go back to the previous event in the score.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.resume">
+<span class="sig-name descname"><span class="pre">resume</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.resume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.resume" title="Link to this definition">¶</a></dt>
+<dd><p>Resume paused playback.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.send_osc">
+<span class="sig-name descname"><span class="pre">send_osc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">address</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.send_osc"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.send_osc" title="Link to this definition">¶</a></dt>
+<dd><p>Send an OSC message to Antescofo.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>address</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – OSC address (will be prefixed with /antescofo/ if not present)</p></li>
+<li><p><strong>*args</strong> – Message arguments</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.set_incoming_osc_port">
+<span class="sig-name descname"><span class="pre">set_incoming_osc_port</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">port</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.set_incoming_osc_port"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.set_incoming_osc_port" title="Link to this definition">¶</a></dt>
+<dd><p>Set the port for incoming OSC messages.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>port</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a></span>) – Port number</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.set_tempo">
+<span class="sig-name descname"><span class="pre">set_tempo</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tempo</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.set_tempo"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.set_tempo" title="Link to this definition">¶</a></dt>
+<dd><p>Set the tempo.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>tempo</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a></span>) – Tempo in BPM (beats per minute)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.start">
+<span class="sig-name descname"><span class="pre">start</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.start"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.start" title="Link to this definition">¶</a></dt>
+<dd><p>Start score playback.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.stop">
+<span class="sig-name descname"><span class="pre">stop</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.stop"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.stop" title="Link to this definition">¶</a></dt>
+<dd><p>Stop score playback.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.AntescofoClient.wait">
+<span class="sig-name descname"><span class="pre">wait</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">seconds</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/client.html#AntescofoClient.wait"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoClient.wait" title="Link to this definition">¶</a></dt>
+<dd><p>Wait for a specified number of seconds.</p>
+<p>Useful for keeping a script alive while Antescofo is playing.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>seconds</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a></span>) – Number of seconds to wait</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="antescofo.AntescofoException">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">AntescofoException</span></span><a class="reference internal" href="../_modules/antescofo/exceptions.html#AntescofoException"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.AntescofoException" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/exceptions.html#Exception" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Exception</span></code></a></p>
+<p>Base exception for all Antescofo-related errors.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="antescofo.ConnectionError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">ConnectionError</span></span><a class="reference internal" href="../_modules/antescofo/exceptions.html#ConnectionError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ConnectionError" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="antescofo.exceptions.html#antescofo.exceptions.AntescofoException" title="antescofo.exceptions.AntescofoException"><code class="xref py py-class docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></p>
+<p>Raised when connection to Antescofo fails.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.Event">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">Event</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">data</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">raw_address</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#Event"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Event" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Represents an event received from Antescofo.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.EventDispatcher">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">EventDispatcher</span></span><a class="reference internal" href="../_modules/antescofo/events.html#EventDispatcher"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventDispatcher" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Manages event subscriptions and dispatching.</p>
+<p>Allows subscribing to specific event types and dispatching events
+to registered handlers.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.EventDispatcher.clear">
+<span class="sig-name descname"><span class="pre">clear</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#EventDispatcher.clear"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventDispatcher.clear" title="Link to this definition">¶</a></dt>
+<dd><p>Clear all event handlers.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.EventDispatcher.dispatch">
+<span class="sig-name descname"><span class="pre">dispatch</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#EventDispatcher.dispatch"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventDispatcher.dispatch" title="Link to this definition">¶</a></dt>
+<dd><p>Dispatch an event to all registered handlers.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>event</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a></span>) – Event to dispatch</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.EventDispatcher.subscribe">
+<span class="sig-name descname"><span class="pre">subscribe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">handler</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#EventDispatcher.subscribe"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventDispatcher.subscribe" title="Link to this definition">¶</a></dt>
+<dd><p>Subscribe to an event type.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a>]</span>) – Type of event to subscribe to, or None for all events</p></li>
+<li><p><strong>handler</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Callable" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code></a>[[<a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a>], <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Callback function to handle the event</p></li>
+</ul>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.EventDispatcher.unsubscribe">
+<span class="sig-name descname"><span class="pre">unsubscribe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">handler</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#EventDispatcher.unsubscribe"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventDispatcher.unsubscribe" title="Link to this definition">¶</a></dt>
+<dd><p>Unsubscribe from an event type.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a>]</span>) – Type of event to unsubscribe from, or None for global handlers</p></li>
+<li><p><strong>handler</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Callable" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code></a>[[<a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a>], <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Handler to remove</p></li>
+</ul>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.EventType">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">EventType</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">values</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#EventType"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventType" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/library/enum.html#enum.Enum" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Enum</span></code></a></p>
+<p>Types of events that can be received from Antescofo.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.EventType.from_message">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_message</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">message_type</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/events.html#EventType.from_message"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.EventType.from_message" title="Link to this definition">¶</a></dt>
+<dd><p>Get EventType from message type string.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="antescofo.InvalidMessageError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">InvalidMessageError</span></span><a class="reference internal" href="../_modules/antescofo/exceptions.html#InvalidMessageError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.InvalidMessageError" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="antescofo.exceptions.html#antescofo.exceptions.AntescofoException" title="antescofo.exceptions.AntescofoException"><code class="xref py py-class docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></p>
+<p>Raised when an invalid OSC message is received.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.Map">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">Map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Represents an Antescofo map (associative array/dictionary).</p>
+<p>Maps are collections of key-value pairs.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Map.from_dict">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dct</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map.from_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map.from_dict" title="Link to this definition">¶</a></dt>
+<dd><p>Create a Map from a Python dictionary.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.types.html#antescofo.types.Map" title="antescofo.types.Map"><code class="xref py py-class docutils literal notranslate"><span class="pre">Map</span></code></a></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Map.get">
+<span class="sig-name descname"><span class="pre">get</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map.get"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map.get" title="Link to this definition">¶</a></dt>
+<dd><p>Get a value by key with an optional default.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Map.items">
+<span class="sig-name descname"><span class="pre">items</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map.items"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map.items" title="Link to this definition">¶</a></dt>
+<dd><p>Return key-value pairs.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Map.keys">
+<span class="sig-name descname"><span class="pre">keys</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map.keys"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map.keys" title="Link to this definition">¶</a></dt>
+<dd><p>Return the keys.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Map.to_dict">
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map.to_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map.to_dict" title="Link to this definition">¶</a></dt>
+<dd><p>Convert to a Python dictionary.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a>]</span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Map.values">
+<span class="sig-name descname"><span class="pre">values</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Map.values"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Map.values" title="Link to this definition">¶</a></dt>
+<dd><p>Return the values.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">OSCCommunicator</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">host</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'localhost'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">send_port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">5678</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">receive_port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Handles OSC communication with Antescofo.</p>
+<p>Manages sending messages to Antescofo and receiving messages from it.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.close"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.close" title="Link to this definition">¶</a></dt>
+<dd><p>Close the communicator and clean up resources.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.send">
+<span class="sig-name descname"><span class="pre">send</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">address</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.send"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.send" title="Link to this definition">¶</a></dt>
+<dd><p>Send an OSC message.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>address</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – OSC address pattern (e.g., “/antescofo/tempo”)</p></li>
+<li><p><strong>*args</strong> – Message arguments</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.send_raw">
+<span class="sig-name descname"><span class="pre">send_raw</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.send_raw"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.send_raw" title="Link to this definition">¶</a></dt>
+<dd><p>Send raw arguments without an address (for internal Antescofo commands).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>*args</strong> – Message arguments (first arg typically the command name)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.start_receiving">
+<span class="sig-name descname"><span class="pre">start_receiving</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.start_receiving"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.start_receiving" title="Link to this definition">¶</a></dt>
+<dd><p>Start the OSC server to receive messages.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.stop_receiving">
+<span class="sig-name descname"><span class="pre">stop_receiving</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.stop_receiving"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.stop_receiving" title="Link to this definition">¶</a></dt>
+<dd><p>Stop the OSC server.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.subscribe">
+<span class="sig-name descname"><span class="pre">subscribe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">handler</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.subscribe"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.subscribe" title="Link to this definition">¶</a></dt>
+<dd><p>Subscribe to events.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a>]</span>) – Type of event to subscribe to, or None for all events</p></li>
+<li><p><strong>handler</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Callable" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code></a>[[<a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a>], <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Callback function to handle events</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.OSCCommunicator.unsubscribe">
+<span class="sig-name descname"><span class="pre">unsubscribe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">handler</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/osc.html#OSCCommunicator.unsubscribe"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCCommunicator.unsubscribe" title="Link to this definition">¶</a></dt>
+<dd><p>Unsubscribe from events.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference internal" href="antescofo.events.html#antescofo.events.EventType" title="antescofo.events.EventType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EventType</span></code></a>]</span>) – Type of event to unsubscribe from</p></li>
+<li><p><strong>handler</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Callable" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code></a>[[<a class="reference internal" href="antescofo.events.html#antescofo.events.Event" title="antescofo.events.Event"><code class="xref py py-class docutils literal notranslate"><span class="pre">Event</span></code></a>], <span class="highlight sphinx_autodoc_typehints-value"><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></a></span>]</span>) – Handler to remove</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="antescofo.OSCError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">OSCError</span></span><a class="reference internal" href="../_modules/antescofo/exceptions.html#OSCError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.OSCError" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="antescofo.exceptions.html#antescofo.exceptions.AntescofoException" title="antescofo.exceptions.AntescofoException"><code class="xref py py-class docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></p>
+<p>Raised when OSC communication fails.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">ScoreBuilder</span></span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Builder pattern for constructing Antescofo scores programmatically.</p>
+<p class="rubric">Example</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">builder</span> <span class="o">=</span> <span class="n">ScoreBuilder</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">builder</span><span class="o">.</span><span class="n">comment</span><span class="p">(</span><span class="s2">"My Score"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">builder</span><span class="o">.</span><span class="n">event</span><span class="p">(</span><span class="s2">"NOTE"</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"C4 60"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">builder</span><span class="o">.</span><span class="n">action</span><span class="p">(</span><span class="s2">"print Hello"</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">builder</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">"myscore.asco.txt"</span><span class="p">)</span>
+</pre></div>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.action">
+<span class="sig-name descname"><span class="pre">action</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">action</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.action"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.action" title="Link to this definition">¶</a></dt>
+<dd><p>Add an action.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>action</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Action code</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreBuilder" title="antescofo.score.ScoreBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Self for chaining</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.comment">
+<span class="sig-name descname"><span class="pre">comment</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.comment"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.comment" title="Link to this definition">¶</a></dt>
+<dd><p>Add a comment.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>text</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Comment text</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreBuilder" title="antescofo.score.ScoreBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Self for chaining</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.event">
+<span class="sig-name descname"><span class="pre">event</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">duration</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attributes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.event"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.event" title="Link to this definition">¶</a></dt>
+<dd><p>Add an event.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Event type</p></li>
+<li><p><strong>duration</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>]</span>) – Duration</p></li>
+<li><p><strong>attributes</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>]</span>) – Attributes</p></li>
+</ul>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreBuilder" title="antescofo.score.ScoreBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Self for chaining</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.get_score">
+<span class="sig-name descname"><span class="pre">get_score</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.get_score"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.get_score" title="Link to this definition">¶</a></dt>
+<dd><p>Get the built score.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreFile" title="antescofo.score.ScoreFile"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreFile</span></code></a></span></p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The ScoreFile object</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.insert">
+<span class="sig-name descname"><span class="pre">insert</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.insert"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.insert" title="Link to this definition">¶</a></dt>
+<dd><p>Insert a file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to insert</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreBuilder" title="antescofo.score.ScoreBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Self for chaining</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.insert_once">
+<span class="sig-name descname"><span class="pre">insert_once</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.insert_once"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.insert_once" title="Link to this definition">¶</a></dt>
+<dd><p>Insert a file once.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to insert</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreBuilder" title="antescofo.score.ScoreBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Self for chaining</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.raw">
+<span class="sig-name descname"><span class="pre">raw</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">line</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.raw"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.raw" title="Link to this definition">¶</a></dt>
+<dd><p>Add a raw line.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>line</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Line to add</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreBuilder" title="antescofo.score.ScoreBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Self for chaining</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreBuilder.save">
+<span class="sig-name descname"><span class="pre">save</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreBuilder.save"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreBuilder.save" title="Link to this definition">¶</a></dt>
+<dd><p>Save the score to a file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to save to</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="antescofo.ScoreError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">ScoreError</span></span><a class="reference internal" href="../_modules/antescofo/exceptions.html#ScoreError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreError" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="antescofo.exceptions.html#antescofo.exceptions.AntescofoException" title="antescofo.exceptions.AntescofoException"><code class="xref py py-class docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></p>
+<p>Raised when score file operations fail.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.ScoreFile">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">ScoreFile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">content</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Represents an Antescofo score file.</p>
+<p>Provides methods to read, write, and manipulate score files.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.add_action">
+<span class="sig-name descname"><span class="pre">add_action</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">action</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.add_action"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.add_action" title="Link to this definition">¶</a></dt>
+<dd><p>Add an action to the score.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>action</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Action code</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.add_comment">
+<span class="sig-name descname"><span class="pre">add_comment</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">comment</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.add_comment"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.add_comment" title="Link to this definition">¶</a></dt>
+<dd><p>Add a comment line.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>comment</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Comment text (will be prefixed with ;)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.add_conditional">
+<span class="sig-name descname"><span class="pre">add_conditional</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">condition</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">if_block</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">else_block</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.add_conditional"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.add_conditional" title="Link to this definition">¶</a></dt>
+<dd><p>Add a conditional block.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>condition</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Condition expression</p></li>
+<li><p><strong>if_block</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Code to execute if condition is true</p></li>
+<li><p><strong>else_block</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>]</span>) – Optional code to execute if condition is false</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.add_event">
+<span class="sig-name descname"><span class="pre">add_event</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">event_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">duration</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attributes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.add_event"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.add_event" title="Link to this definition">¶</a></dt>
+<dd><p>Add an event to the score.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>event_type</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Type of event (e.g., “NOTE”, “CHORD”)</p></li>
+<li><p><strong>duration</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>]</span>) – Duration of the event</p></li>
+<li><p><strong>attributes</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Optional" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>]</span>) – Additional attributes</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.append">
+<span class="sig-name descname"><span class="pre">append</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">line</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.append"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.append" title="Link to this definition">¶</a></dt>
+<dd><p>Append a line to the score.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>line</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Line to append</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.clear">
+<span class="sig-name descname"><span class="pre">clear</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.clear"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.clear" title="Link to this definition">¶</a></dt>
+<dd><p>Clear the score content.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.insert">
+<span class="sig-name descname"><span class="pre">insert</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.insert"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.insert" title="Link to this definition">¶</a></dt>
+<dd><p>Insert a line at a specific position.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>index</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a></span>) – Position to insert at</p></li>
+<li><p><strong>line</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Line to insert</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.insert_file">
+<span class="sig-name descname"><span class="pre">insert_file</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">quote_if_spaces</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.insert_file"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.insert_file" title="Link to this definition">¶</a></dt>
+<dd><p>Insert a &#64;insert directive for another file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to the file to insert</p></li>
+<li><p><strong>quote_if_spaces</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a></span>) – Whether to quote the filepath if it contains spaces</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.insert_file_once">
+<span class="sig-name descname"><span class="pre">insert_file_once</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">quote_if_spaces</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.insert_file_once"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.insert_file_once" title="Link to this definition">¶</a></dt>
+<dd><p>Insert a &#64;insert_once directive for another file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to the file to insert</p></li>
+<li><p><strong>quote_if_spaces</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a></span>) – Whether to quote the filepath if it contains spaces</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.load">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">load</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.load"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.load" title="Link to this definition">¶</a></dt>
+<dd><p>Load a score file from disk.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to the score file</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.score.html#antescofo.score.ScoreFile" title="antescofo.score.ScoreFile"><code class="xref py py-class docutils literal notranslate"><span class="pre">ScoreFile</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ScoreFile object</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#antescofo.ScoreError" title="antescofo.ScoreError"><strong>ScoreError</strong></a> – If the file cannot be read</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.ScoreFile.save">
+<span class="sig-name descname"><span class="pre">save</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/score.html#ScoreFile.save"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.ScoreFile.save" title="Link to this definition">¶</a></dt>
+<dd><p>Save the score to a file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a>]</span>) – Path to save the score to</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#antescofo.ScoreError" title="antescofo.ScoreError"><strong>ScoreError</strong></a> – If the file cannot be written</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="antescofo.Tab">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">Tab</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">values</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Tab"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Tab" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Represents an Antescofo tab (array/list).</p>
+<p>Tabs are ordered collections of values that can be of mixed types.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Tab.append">
+<span class="sig-name descname"><span class="pre">append</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Tab.append"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Tab.append" title="Link to this definition">¶</a></dt>
+<dd><p>Add a value to the end of the tab.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Tab.from_list">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_list</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">lst</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Tab.from_list"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Tab.from_list" title="Link to this definition">¶</a></dt>
+<dd><p>Create a Tab from a Python list.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="antescofo.types.html#antescofo.types.Tab" title="antescofo.types.Tab"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tab</span></code></a></span></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="antescofo.Tab.to_list">
+<span class="sig-name descname"><span class="pre">to_list</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#Tab.to_list"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.Tab.to_list" title="Link to this definition">¶</a></dt>
+<dd><p>Convert to a Python list.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code></a>[<a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a>]</span></p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="antescofo.TimeoutError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">TimeoutError</span></span><a class="reference internal" href="../_modules/antescofo/exceptions.html#TimeoutError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.TimeoutError" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="antescofo.exceptions.html#antescofo.exceptions.AntescofoException" title="antescofo.exceptions.AntescofoException"><code class="xref py py-class docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></p>
+<p>Raised when an operation times out.</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.from_osc_value">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">from_osc_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#from_osc_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.from_osc_value" title="Link to this definition">¶</a></dt>
+<dd><p>Convert an OSC value to a Python value.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>value</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a></span>) – OSC value to convert</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>, <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>, <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference internal" href="antescofo.types.html#antescofo.types.Tab" title="antescofo.types.Tab"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tab</span></code></a>, <a class="reference internal" href="antescofo.types.html#antescofo.types.Map" title="antescofo.types.Map"><code class="xref py py-class docutils literal notranslate"><span class="pre">Map</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code></a>]</span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Python value</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.get_config_value">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">get_config_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#get_config_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.get_config_value" title="Link to this definition">¶</a></dt>
+<dd><p>Get a specific configuration value.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>key</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Configuration key</p></li>
+<li><p><strong>default</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a></span>) – Default value if key not found</p></li>
+</ul>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Configuration value</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.init_config">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">init_config</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">force</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#init_config"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.init_config" title="Link to this definition">¶</a></dt>
+<dd><p>Initialize user configuration with defaults.</p>
+<p>Creates ~/.config/antescofo/config.json with default settings.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>force</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a></span>) – If True, overwrite existing config</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Path to the config file</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.load_config">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">load_config</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reload</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#load_config"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.load_config" title="Link to this definition">¶</a></dt>
+<dd><p>Load user configuration.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>reload</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#bool" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a></span>) – If True, bypass cache and reload from disk</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a>]</span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Configuration dictionary</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.print_config">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">print_config</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#print_config"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.print_config" title="Link to this definition">¶</a></dt>
+<dd><p>Print the current configuration.</p>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.resolve_score_path">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">resolve_score_path</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">score_name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#resolve_score_path"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.resolve_score_path" title="Link to this definition">¶</a></dt>
+<dd><p>Resolve a score file path.</p>
+<p>If score_name is relative, looks in the default score directory.
+If absolute, uses as-is.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>score_name</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Score filename or path</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Resolved absolute path</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.save_config">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">save_config</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">config</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#save_config"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.save_config" title="Link to this definition">¶</a></dt>
+<dd><p>Save configuration to file.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>config</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a>]</span>) – Configuration dictionary to save</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.set_config_value">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">set_config_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/util.html#set_config_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.set_config_value" title="Link to this definition">¶</a></dt>
+<dd><p>Set a specific configuration value and save.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>key</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Configuration key</p></li>
+<li><p><strong>value</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a></span>) – Value to set</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="antescofo.to_osc_value">
+<span class="sig-prename descclassname"><span class="pre">antescofo.</span></span><span class="sig-name descname"><span class="pre">to_osc_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/antescofo/types.html#to_osc_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#antescofo.to_osc_value" title="Link to this definition">¶</a></dt>
+<dd><p>Convert a Python value to an OSC-compatible value.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>value</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Union" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Union</span></code></a>[<a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>, <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#float" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>, <a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference internal" href="antescofo.types.html#antescofo.types.Tab" title="antescofo.types.Tab"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tab</span></code></a>, <a class="reference internal" href="antescofo.types.html#antescofo.types.Map" title="antescofo.types.Map"><code class="xref py py-class docutils literal notranslate"><span class="pre">Map</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.List" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code></a>, <a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Dict" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code></a>]</span>) – Python value to convert</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.Any" title="(in Python v3.15)"><code class="xref py py-data docutils literal notranslate"><span class="pre">Any</span></code></a></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>OSC-compatible value</p>
+</dd>
+</dl>
+</dd></dl>
+
+<p class="rubric">Modules</p>
+<div class="table-wrapper autosummary longtable docutils container">
+<table class="autosummary longtable docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="antescofo.client.html#module-antescofo.client" title="antescofo.client"><code class="xref py py-obj docutils literal notranslate"><span class="pre">client</span></code></a></p></td>
+<td><p>High-level client interface for Antescofo.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="antescofo.constants.html#module-antescofo.constants" title="antescofo.constants"><code class="xref py py-obj docutils literal notranslate"><span class="pre">constants</span></code></a></p></td>
+<td><p>Constants for Antescofo communication.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="antescofo.events.html#module-antescofo.events" title="antescofo.events"><code class="xref py py-obj docutils literal notranslate"><span class="pre">events</span></code></a></p></td>
+<td><p>Event handling system for Antescofo.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="antescofo.exceptions.html#module-antescofo.exceptions" title="antescofo.exceptions"><code class="xref py py-obj docutils literal notranslate"><span class="pre">exceptions</span></code></a></p></td>
+<td><p>Custom exceptions for the Antescofo Python interface.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="antescofo.osc.html#module-antescofo.osc" title="antescofo.osc"><code class="xref py py-obj docutils literal notranslate"><span class="pre">osc</span></code></a></p></td>
+<td><p>OSC (Open Sound Control) communication layer for Antescofo.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="antescofo.score.html#module-antescofo.score" title="antescofo.score"><code class="xref py py-obj docutils literal notranslate"><span class="pre">score</span></code></a></p></td>
+<td><p>Antescofo score file handling.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="antescofo.simple_antescofo_score_generator.html#module-antescofo.simple_antescofo_score_generator" title="antescofo.simple_antescofo_score_generator"><code class="xref py py-obj docutils literal notranslate"><span class="pre">simple_antescofo_score_generator</span></code></a></p></td>
+<td><p>Utility script to generate a simple Antescofo score file for the demo.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="antescofo.types.html#module-antescofo.types" title="antescofo.types"><code class="xref py py-obj docutils literal notranslate"><span class="pre">types</span></code></a></p></td>
+<td><p>Data type mappings between Python and Antescofo.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="antescofo.util.html#module-antescofo.util" title="antescofo.util"><code class="xref py py-obj docutils literal notranslate"><span class="pre">util</span></code></a></p></td>
+<td><p>Configuration management and utilities for Antescofo.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="antescofo.wip.html#module-antescofo.wip" title="antescofo.wip"><code class="xref py py-obj docutils literal notranslate"><span class="pre">wip</span></code></a></p></td>
+<td><p>WIP (Work In Progress) - Python-native Antescofo alternative.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="antescofo.client.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">antescofo.client</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="../api.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">API reference</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            Made with 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">antescofo</a><ul>
+<li><a class="reference internal" href="#antescofo.ActionTraceEvent"><code class="docutils literal notranslate"><span class="pre">ActionTraceEvent</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient"><code class="docutils literal notranslate"><span class="pre">AntescofoClient</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.configure_ascograph"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.configure_ascograph()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.connect"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.connect()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.disconnect"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.disconnect()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.enable_incoming_osc"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.enable_incoming_osc()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.enable_osc_communication"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.enable_osc_communication()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.load_score"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.load_score()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.next_event"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.next_event()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.off"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.off()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.on"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.on()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.pause"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.pause()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.prev_event"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.prev_event()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.resume"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.resume()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.send_osc"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.send_osc()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.set_incoming_osc_port"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.set_incoming_osc_port()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.set_tempo"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.set_tempo()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.start"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.start()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.stop"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.stop()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.AntescofoClient.wait"><code class="docutils literal notranslate"><span class="pre">AntescofoClient.wait()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.AntescofoException"><code class="docutils literal notranslate"><span class="pre">AntescofoException</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ConnectionError"><code class="docutils literal notranslate"><span class="pre">ConnectionError</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.EventDispatcher"><code class="docutils literal notranslate"><span class="pre">EventDispatcher</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.EventDispatcher.clear"><code class="docutils literal notranslate"><span class="pre">EventDispatcher.clear()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.EventDispatcher.dispatch"><code class="docutils literal notranslate"><span class="pre">EventDispatcher.dispatch()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.EventDispatcher.subscribe"><code class="docutils literal notranslate"><span class="pre">EventDispatcher.subscribe()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.EventDispatcher.unsubscribe"><code class="docutils literal notranslate"><span class="pre">EventDispatcher.unsubscribe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.EventType"><code class="docutils literal notranslate"><span class="pre">EventType</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.EventType.from_message"><code class="docutils literal notranslate"><span class="pre">EventType.from_message()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.InvalidMessageError"><code class="docutils literal notranslate"><span class="pre">InvalidMessageError</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Map"><code class="docutils literal notranslate"><span class="pre">Map</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.Map.from_dict"><code class="docutils literal notranslate"><span class="pre">Map.from_dict()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Map.get"><code class="docutils literal notranslate"><span class="pre">Map.get()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Map.items"><code class="docutils literal notranslate"><span class="pre">Map.items()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Map.keys"><code class="docutils literal notranslate"><span class="pre">Map.keys()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Map.to_dict"><code class="docutils literal notranslate"><span class="pre">Map.to_dict()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Map.values"><code class="docutils literal notranslate"><span class="pre">Map.values()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.close"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.close()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.send"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.send()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.send_raw"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.send_raw()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.start_receiving"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.start_receiving()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.stop_receiving"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.stop_receiving()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.subscribe"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.subscribe()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.OSCCommunicator.unsubscribe"><code class="docutils literal notranslate"><span class="pre">OSCCommunicator.unsubscribe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.OSCError"><code class="docutils literal notranslate"><span class="pre">OSCError</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.action"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.action()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.comment"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.comment()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.event"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.event()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.get_score"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.get_score()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.insert"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.insert()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.insert_once"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.insert_once()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.raw"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.raw()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreBuilder.save"><code class="docutils literal notranslate"><span class="pre">ScoreBuilder.save()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.ScoreError"><code class="docutils literal notranslate"><span class="pre">ScoreError</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile"><code class="docutils literal notranslate"><span class="pre">ScoreFile</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.ScoreFile.add_action"><code class="docutils literal notranslate"><span class="pre">ScoreFile.add_action()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.add_comment"><code class="docutils literal notranslate"><span class="pre">ScoreFile.add_comment()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.add_conditional"><code class="docutils literal notranslate"><span class="pre">ScoreFile.add_conditional()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.add_event"><code class="docutils literal notranslate"><span class="pre">ScoreFile.add_event()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.append"><code class="docutils literal notranslate"><span class="pre">ScoreFile.append()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.clear"><code class="docutils literal notranslate"><span class="pre">ScoreFile.clear()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.insert"><code class="docutils literal notranslate"><span class="pre">ScoreFile.insert()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.insert_file"><code class="docutils literal notranslate"><span class="pre">ScoreFile.insert_file()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.insert_file_once"><code class="docutils literal notranslate"><span class="pre">ScoreFile.insert_file_once()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.load"><code class="docutils literal notranslate"><span class="pre">ScoreFile.load()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.ScoreFile.save"><code class="docutils literal notranslate"><span class="pre">ScoreFile.save()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.Tab"><code class="docutils literal notranslate"><span class="pre">Tab</span></code></a><ul>
+<li><a class="reference internal" href="#antescofo.Tab.append"><code class="docutils literal notranslate"><span class="pre">Tab.append()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Tab.from_list"><code class="docutils literal notranslate"><span class="pre">Tab.from_list()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.Tab.to_list"><code class="docutils literal notranslate"><span class="pre">Tab.to_list()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#antescofo.TimeoutError"><code class="docutils literal notranslate"><span class="pre">TimeoutError</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.from_osc_value"><code class="docutils literal notranslate"><span class="pre">from_osc_value()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.get_config_value"><code class="docutils literal notranslate"><span class="pre">get_config_value()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.init_config"><code class="docutils literal notranslate"><span class="pre">init_config()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.load_config"><code class="docutils literal notranslate"><span class="pre">load_config()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.print_config"><code class="docutils literal notranslate"><span class="pre">print_config()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.resolve_score_path"><code class="docutils literal notranslate"><span class="pre">resolve_score_path()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.save_config"><code class="docutils literal notranslate"><span class="pre">save_config()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.set_config_value"><code class="docutils literal notranslate"><span class="pre">set_config_value()</span></code></a></li>
+<li><a class="reference internal" href="#antescofo.to_osc_value"><code class="docutils literal notranslate"><span class="pre">to_osc_value()</span></code></a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=f024b623"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=fd10adb8"></script>
+    </body>
+</html>

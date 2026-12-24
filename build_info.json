@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-24T05:37:51Z",
+  "package": {
+    "name": "antescofo",
+    "version": "0.1.4",
+    "display_name": "antescofo",
+    "source": "pyproject.toml"
+  },
+  "git": {
+    "available": true,
+    "commit": "fa07e32f3c5e2aac3898e5bcc6d8280e367b8dbb",
+    "short_commit": "fa07e32",
+    "branch": "main",
+    "tags": [
+      "0.1.4"
+    ],
+    "dirty": false,
+    "remote_url": "https://github.com/thorwhalen/antescofo",
+    "commit_url": "https://github.com/thorwhalen/antescofo/commit/fa07e32f3c5e2aac3898e5bcc6d8280e367b8dbb",
+    "error": null
+  },
+  "ci": {
+    "provider": "github",
+    "repository": "thorwhalen/antescofo",
+    "sha": "7c3fe178d432522e202abb50e91d649b974b6159",
+    "sha_in_history": true,
+    "ref": "refs/heads/main",
+    "ref_name": "main",
+    "run_id": "51519077596",
+    "run_url": "https://github.com/thorwhalen/antescofo/actions/runs/51519077596",
+    "server_url": "https://github.com"
+  },
+  "tools": {
+    "epythet": "0.2.32",
+    "sphinx": "9.1.1",
+    "docutils": "0.22.4",
+    "python": "3.12.16"
+  },
+  "config": {
+    "theme": "auto",
+    "html_theme": "furo",
+    "accent": "#5a5e00",
+    "mode": "auto",
+    "api_generator": "autosummary",
+    "ignore": [
+      "tests/",
+      "scrap/",
+      "examples/"
+    ],
+    "agent_outputs": true,
+    "aggregates": [
+      "md"
+    ],
+    "ai_artifacts": true,
+    "provenance": true,
+    "docs_dir": "docsrc"
+  },
+  "site": {
+    "modules_documented": 15,
+    "objects_documented": 217
+  },
+  "pypi": {
+    "checked": true,
+    "latest": "0.1.4",
+    "relation": "same",
+    "error": null
+  },
+  "reproduce": "git clone https://github.com/thorwhalen/antescofo && cd antescofo\ngit checkout fa07e32f3c5e2aac3898e5bcc6d8280e367b8dbb\npip install \"epythet==0.2.32\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "warnings": [],
+  "alignment": {
+    "aligned": true,
+    "notes": []
+  }
+}
