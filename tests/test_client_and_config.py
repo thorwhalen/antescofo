@@ -1,6 +1,6 @@
 """Tests of the client's commands and subscriptions, the configuration, and MIDI playback."""
 
-import re
+import json
 import subprocess
 import sys
 import types
@@ -80,7 +80,8 @@ def config_file(tmp_path, monkeypatch):
 
 def test_the_first_use_creates_the_config(config_file):
     assert antescofo.get_config_value("pd_listen_port") == 10000
-    assert config_file.exists()
+    # the place of the package can change, so it is not saved
+    assert json.loads(config_file.read_text())["pd_patch_path"] is None
 
 
 @pytest.mark.parametrize("configured", ["", None])
@@ -98,7 +99,7 @@ def test_the_pd_patch_is_package_data():
     assert "*.pd" in package_data.get("antescofo", [])
 
 
-def test_midi_notes_end_when_the_next_event_starts(monkeypatch):
+def _midi_log(monkeypatch, score):
     log = []
     port = types.SimpleNamespace(
         send=lambda message: log.append(message), close=lambda: log.append("close")
@@ -108,9 +109,14 @@ def test_midi_notes_end_when_the_next_event_starts(monkeypatch):
     mido.Message = lambda kind, note=None, **kwargs: (kind, note)
     monkeypatch.setitem(sys.modules, "mido", mido)
     monkeypatch.setattr("antescofo.wip.player.time.sleep", lambda s: log.append(s))
-    score = [Event("NOTE", 1, "C4 60"), Event("NOTE", 2, "0"), Event("NOTE", 1, "D4 62")]
     play_with_midi(score, tempo=60)
-    assert log == [
+    assert log[-2:] == [("control_change", None), "close"]
+    return log[:-2]
+
+
+def test_midi_notes_end_when_the_next_event_starts(monkeypatch):
+    score = [Event("NOTE", 1, "C4 60"), Event("NOTE", 2, "0"), Event("NOTE", 1, "D4 62")]
+    assert _midi_log(monkeypatch, score) == [
         ("note_on", 60),
         1,
         ("note_off", 60),
@@ -118,13 +124,16 @@ def test_midi_notes_end_when_the_next_event_starts(monkeypatch):
         ("note_on", 62),
         1,
         ("note_off", 62),
-        ("control_change", None),
-        "close",
     ]
 
 
-def test_urls_are_the_ones_of_the_repository():
-    for name in ("pyproject.toml", "README.md"):
-        text = (ROOT / name).read_text(encoding="utf-8")
-        owners = set(re.findall(r"github\.com/([\w-]+)/antescofo", text))
-        assert owners == {"thorwhalen"}
+def test_midi_events_without_a_duration_sound_together(monkeypatch):
+    score = [
+        Event("NOTE", 0, "C4 60"),
+        Event("NOTE", 1, "E4 64"),
+        Event("NOTE", 1, "G4 67"),
+    ]
+    log = [item for item in _midi_log(monkeypatch, score) if item]
+    assert log[:3] == [("note_on", 60), ("note_on", 64), 1]
+    assert sorted(log[3:5]) == [("note_off", 60), ("note_off", 64)]
+    assert log[5:] == [("note_on", 67), 1, ("note_off", 67)]

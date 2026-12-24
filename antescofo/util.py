@@ -20,7 +20,7 @@ _DEFAULT_CONFIG = {
     "antescofo_send_port": 5678,
     "python_receive_port": 9999,
     "pd_listen_port": 10000,  # Port where PD synth listens for OSC
-    "pd_patch_path": None,  # User should set this
+    "pd_patch_path": None,  # None for the patch of the package (see get_pd_patch_path)
     "antescofo_external_path": "/Applications/Pd-0.56-2.app/Contents/Resources/extra/",
     "default_score_dir": str(Path.home() / "Music" / "antescofo_scores"),
     "enable_logging": True,
@@ -70,13 +70,9 @@ def init_config(force: bool = False) -> Path:
         logger.info(f"Config already exists at {CONFIG_FILE}")
         return CONFIG_FILE
 
-    # Create default config with user-specific paths
-    config = _DEFAULT_CONFIG.copy()
-    config["pd_patch_path"] = _get_default_pd_patch_path()
-
-    # Save config
+    # Save the default config
     with open(CONFIG_FILE, "w") as f:
-        json.dump(config, f, indent=2)
+        json.dump(_DEFAULT_CONFIG, f, indent=2)
 
     logger.info(f"Created config file at {CONFIG_FILE}")
     return CONFIG_FILE

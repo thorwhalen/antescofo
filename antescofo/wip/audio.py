@@ -48,11 +48,18 @@ def play_with_midi(
     else:
         port = mido.open_output()
 
-    sounding: list[int] = []  # the MIDI notes to end when the next event starts
+    sounding: list[int] = []  # the MIDI notes to end when time has passed
+    time_passed = False
 
     def _send_note(event: Event) -> None:
-        """End the note of the previous event, then parse and send MIDI note."""
-        _send_notes_off()
+        """End the notes of the previous events, then parse and send MIDI note.
+
+        Events without a duration (a chord) sound until the next event that has one ends.
+        """
+        nonlocal time_passed
+        if time_passed:
+            _send_notes_off()
+        time_passed = event.duration > 0
         parts = event.data.split()
         if len(parts) >= 2:
             # Extract MIDI note number (e.g., "C4 60" → 60)
